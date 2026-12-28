@@ -133,7 +133,7 @@ function page() {
   };
   const context = vm.createContext({document, TextDecoder, Blob, setTimeout:fn=>fn(),
     URL:{createObjectURL:blob=>blob, revokeObjectURL() {}}});
-  for (const script of html.matchAll(/<script[^>]*>([\s\S]*?)<\/script>/g)) {
+  for (const script of html.matchAll(/<script[^>]*>([\s\S]*?)<\/script>/gi)) {
     vm.runInContext(script[1],context);
   }
   return {ids, tabs, downloads};
