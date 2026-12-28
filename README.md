@@ -1,5 +1,11 @@
 # PaisePair
 
+[**Try the live example**](https://leoooo07.github.io/PaisePair/PaisePair.html) · [Test results](https://github.com/Leoooo07/PaisePair/actions/workflows/check.yml)
+
+Find two ₹5,800 candidates for INV-103. Compare references before you link a payment.
+
+![Sample view of PaisePair](./preview.jpg)
+
 Compare two INR spreadsheets offline. PaisePair pairs each invoice with at most one payment and shows why the remaining records need attention. It runs from a single HTML file or the command line.
 
 [**Download PaisePair.html**](https://github.com/Leoooo07/PaisePair/releases/latest/download/PaisePair.html) · [Release notes](https://github.com/Leoooo07/PaisePair/releases/latest) · [Source ZIP](https://github.com/Leoooo07/PaisePair/archive/refs/heads/main.zip) · [Give feedback](https://github.com/Leoooo07/PaisePair/issues/new?template=feedback.yml)
@@ -73,7 +79,7 @@ The optional final argument sets the date window in whole days from 0 to 365. It
 
 ## Contributing
 
-See how a report about [repeated spaces in party search](https://github.com/Leoooo07/PaisePair/issues/1) led to a [proposed fix](https://github.com/Leoooo07/PaisePair/pull/2). Before starting a change, check [open pull requests](https://github.com/Leoooo07/PaisePair/pulls) and read the [contribution guide](./CONTRIBUTING.md).
+See how a report about [repeated spaces in party search](https://github.com/Leoooo07/PaisePair/issues/1) led to a [merged fix by @Devesh-Yadav10](https://github.com/Leoooo07/PaisePair/pull/2). Before starting a change, check [open pull requests](https://github.com/Leoooo07/PaisePair/pulls) and read the [contribution guide](./CONTRIBUTING.md).
 
 The initial implementation was built with AI assistance. All examples are fictional.
 
