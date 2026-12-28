@@ -264,7 +264,7 @@ const PaisePair = (() => {
     'PAY-507,2026-04-13,River Loom,8280,PO-23\n' +
     'PAY-508,2026-04-19,Sunline Supply,710,\n'
   ];
-  return {compare, exportCSV, samples, candidatePage};
+  return {compare, exportCSV, samples, candidatePage, normal};
 })();
 </script>
 <script>
@@ -286,8 +286,10 @@ function save(name, contents) {
 }
 function filteredRows() {
   const q = $('query').value.trim().toLowerCase();
+  const partyQuery = PaisePair.normal(q);
   return rows.filter(r => (!filter || r.status === names[filter]) &&
-    (!q || [r.invoice,r.payment].some(x => x && [x.party,x.id,x.ref].some(v => v.toLowerCase().includes(q)))));
+    (!q || [r.invoice,r.payment].some(x => x &&
+      (PaisePair.normal(x.party).includes(partyQuery) || [x.id,x.ref].some(v => v.toLowerCase().includes(q))))));
 }
 function inspect(row) {
   const record = row.invoice || row.payment;

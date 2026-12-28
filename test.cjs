@@ -232,3 +232,26 @@ test('page controls with a minimal DOM including file import, filters, export an
   assert.equal(ids.mode.textContent,'Sample data');
   assert.equal(ids.clear.hidden,true);
 });
+
+test('party search ignores repeated whitespace without changing source exports', async () => {
+  const {ids,tabs,downloads} = page();
+  tabs[2].onclick();
+  ids.query.value = 'Banyan  Studio'; ids.query.oninput();
+  assert.equal(ids.rows.children.length,3);
+  ids.subset.onclick();
+  assert.equal((await downloads[0].href.text()).trim().split('\r\n').length,4);
+
+  ids.import.onclick();
+  ids.invoiceInput.files = [new Blob([invoice.replace('Maple Works','Maple  Works')])];
+  ids.paymentInput.files = [new Blob([payment])];
+  await ids.run.onclick();
+  tabs[0].onclick();
+  ids.query.value = 'Maple Works'; ids.query.oninput();
+  assert.equal(ids.rows.children.length,1);
+  ids.subset.onclick();
+  assert.match(await downloads[1].href.text(), /Maple  Works/);
+  ids.query.value = 'I1'; ids.query.oninput();
+  assert.equal(ids.rows.children.length,1);
+  ids.query.value = 'PO1'; ids.query.oninput();
+  assert.equal(ids.rows.children.length,1);
+});
