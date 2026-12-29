@@ -20,7 +20,7 @@ Open the downloaded HTML file in a desktop browser. It starts with fictional rec
 
 The app makes no network requests. It keeps the comparison in memory. Use **Clear & load sample** or close the tab when finished. Input files and downloaded reports remain on your device. Keep real records outside the repository.
 
-If a payment looks wrong, check the bank CSV for missing entries or repeated references in [StatementCheck](https://github.com/Leoooo07/StatementCheck) before accepting the match. [Explore all five finance tools](https://github.com/Leoooo07).
+If a payment looks wrong, check the bank CSV for missing entries or repeated references in [StatementCheck](https://github.com/Leoooo07/StatementCheck) before accepting the match. [Explore all six tools](https://leoooo07.github.io/Leoooo07/) · [GitHub profile](https://github.com/Leoooo07).
 
 ## Prepare the CSV files
 
