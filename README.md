@@ -1,6 +1,6 @@
 # PaisePair
 
-[**Try the live example**](https://leoooo07.github.io/PaisePair/PaisePair.html) · [Test results](https://github.com/Leoooo07/PaisePair/actions/workflows/check.yml)
+[**Try the live example**](https://hemantlabs.github.io/PaisePair/PaisePair.html) · [Test results](https://github.com/hemantlabs/PaisePair/actions/workflows/check.yml)
 
 Find two ₹5,800 candidates for INV-103. Compare references before you link a payment.
 
@@ -8,13 +8,13 @@ Find two ₹5,800 candidates for INV-103. Compare references before you link a p
 
 Compare two INR spreadsheets offline. PaisePair pairs each invoice with at most one payment and shows why the remaining records need attention. It runs from a single HTML file or the command line.
 
-[**Download PaisePair.html**](https://github.com/Leoooo07/PaisePair/releases/latest/download/PaisePair.html) · [Release notes](https://github.com/Leoooo07/PaisePair/releases/latest) · [Source ZIP](https://github.com/Leoooo07/PaisePair/archive/refs/heads/main.zip) · [Give feedback](https://github.com/Leoooo07/PaisePair/issues/new?template=feedback.yml)
+[**Download PaisePair.html**](https://github.com/hemantlabs/PaisePair/releases/latest/download/PaisePair.html) · [Release notes](https://github.com/hemantlabs/PaisePair/releases/latest) · [Source ZIP](https://github.com/hemantlabs/PaisePair/archive/refs/heads/main.zip) · [Give feedback](https://github.com/hemantlabs/PaisePair/issues/new?template=feedback.yml)
 
 Open the downloaded HTML file in a desktop browser. It starts with fictional records and runs offline. The source ZIP includes the tests and command-line tool.
 
 ## Compare date windows
 
-[Try Match stability](https://leoooo07.github.io/PaisePair/PaisePair.html#audit). The three-day example has four matches. Same-day matching keeps two. Preview both added and removed pairs before changing your policy. A smaller window can hide a competing candidate, so check the underlying references. The preview leaves exports unchanged.
+[Try Match stability](https://hemantlabs.github.io/PaisePair/PaisePair.html#audit). The three-day example has four matches. Same-day matching keeps two. Preview both added and removed pairs before changing your policy. A smaller window can hide a competing candidate, so check the underlying references. The preview leaves exports unchanged.
 
 ## Try the sample in a browser
 
@@ -24,7 +24,7 @@ Open the downloaded HTML file in a desktop browser. It starts with fictional rec
 
 The app makes no network requests. It keeps the comparison in memory. Use **Clear & load sample** or close the tab when finished. Input files and downloaded reports remain on your device. Keep real records outside the repository.
 
-If a payment looks wrong, check the bank CSV for missing entries or repeated references in [StatementCheck](https://github.com/Leoooo07/StatementCheck) before accepting the match. [Explore all six tools](https://leoooo07.github.io/Leoooo07/) · [GitHub profile](https://github.com/Leoooo07).
+If a payment looks wrong, check the bank CSV for missing entries or repeated references in [StatementCheck](https://github.com/hemantlabs/StatementCheck) before accepting the match. [Explore all six tools](https://hemantlabs.github.io/hemantlabs/) · [GitHub profile](https://github.com/hemantlabs).
 
 ## Prepare the CSV files
 
@@ -83,7 +83,7 @@ The optional final argument sets the date window in whole days from 0 to 365. It
 
 ## Contributing
 
-See how a report about [repeated spaces in party search](https://github.com/Leoooo07/PaisePair/issues/1) led to a [merged fix by @Devesh-Yadav10](https://github.com/Leoooo07/PaisePair/pull/2). Before starting a change, check [open pull requests](https://github.com/Leoooo07/PaisePair/pulls) and read the [contribution guide](./CONTRIBUTING.md).
+See how a report about [repeated spaces in party search](https://github.com/hemantlabs/PaisePair/issues/1) led to a [merged fix by @Devesh-Yadav10](https://github.com/hemantlabs/PaisePair/pull/2). Before starting a change, check [open pull requests](https://github.com/hemantlabs/PaisePair/pulls) and read the [contribution guide](./CONTRIBUTING.md).
 
 The initial implementation was built with AI assistance. All examples are fictional.
 
