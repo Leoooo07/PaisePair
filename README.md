@@ -12,6 +12,10 @@ Compare two INR spreadsheets offline. PaisePair pairs each invoice with at most 
 
 Open the downloaded HTML file in a desktop browser. It starts with fictional records and runs offline. The source ZIP includes the tests and command-line tool.
 
+## Compare date windows
+
+[Try Match stability](https://leoooo07.github.io/PaisePair/PaisePair.html#audit). The three-day example has four matches. Same-day matching keeps two. Preview both added and removed pairs before changing your policy. A smaller window can hide a competing candidate, so check the underlying references. The preview leaves exports unchanged.
+
 ## Try the sample in a browser
 
 1. The sample includes seven fictional invoices and eight payments. With a three-day window, four pairs total **₹50,290.50**, five individual records need review and two have no match.

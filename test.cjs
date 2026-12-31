@@ -255,3 +255,13 @@ test('party search ignores repeated whitespace without changing source exports',
   ids.query.value = 'PO1'; ids.query.oninput();
   assert.equal(ids.rows.children.length,1);
 });
+
+test('window preview does not change the active reconciliation',()=>{
+ const {ids}=page();
+ assert.match(ids.delta.textContent,/4 → 2 pairs/);
+ ids.trial.value='3';ids.simulate.onclick();
+ assert.match(ids.delta.textContent,/0 removed · 0 added/);
+ ids.trial.value='-1';ids.simulate.onclick();
+ assert.match(ids.delta.textContent,/365/);
+ assert.equal(ids.days.value,'3');
+});
